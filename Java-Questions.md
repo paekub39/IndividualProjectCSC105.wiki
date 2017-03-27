@@ -35,11 +35,11 @@
    - the "String" and the "StringBuffer" are thread safe, but the "StringBuilder" is not thread safe.
 
 **10. What is the difference between the “final” keyword and the “finally” keyword?**
-     - The "final" keyword is the keyword to make the constant value and can't change
-     - The "finally" is a block to order a program do in this block.
+    - The "final" keyword is the keyword to make the constant value and can't change
+    - The "finally" is a block to order a program do in this block.
 
 **11. What are Java’s “enum” classes?**
-     - Java's "enum" classes are classes that allow variables to be a fixed set of constant.
+    - Java's "enum" classes are classes that allow variables to be a fixed set of constant.
 
 **12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?**
-     - basic "Interfaces" of the Java Collections Framwork are "collection", "set", "list", "queue", "deque" ,and "map"
+    - basic "Interfaces" of the Java Collections Framework are "collection", "set", "list", "queue", "deque" ,and "map"
