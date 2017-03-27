@@ -22,7 +22,9 @@ variable or where is the variable that you want to use.
    - The default constructor look "public className(){}" when the name of class is className.
 
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
-   - s1 and s2 is not the same object and not the same address, but it has the same value.
+   - The program create an new object every times when you use "new String();". So, the address of each objects are difference, but for each object maybe have the same values.
+   - When you create an new string by double quote, the program will find and use the same values as you created before create an new object.
+
 
 8. What is the difference between the “==” operator and the “equals” method?
    - The "==" is the operator of int.
