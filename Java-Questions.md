@@ -25,7 +25,7 @@
   - When you create an new string by double quote, the program will find and use the same values as you created before create an new object.
 
 **8. What is the difference between the “==” operator and the “equals” method?**
-  - The "==" is the operator of int.
+  - The "==" is the operator of values​ that type number. Such as, int, short, byte.
   - The "equals" is the method of String.
 
 **9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?**
